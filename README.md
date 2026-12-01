@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Girosc�pio a laser mede rota��o com sensibilidade sem precedentes](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=giroscopio-laser&id=010165261201)
+- [Pneu reutiliz�vel permite troca da banda de rodagem](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pneu-reutilizavel&id=010170261201)
+- [Material biomim�tico recria conex�es mais resistentes do corpo humano](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=metamaterial-biomimetico&id=010160261201)
 - [Borra de caf� vira biodiesel com alto rendimento](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=borra-cafe-biodiesel&id=010115261130)
 - [Apagando estrelas para enxergar seus planetas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=apagando-estrelas-encontrar-exoplanetas&id=010130261130)
 - [F�sicos acessam magnetismo do n�cleo de um �nico �tomo](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=magnetismo-nucleo-unico-atomo&id=010110261130)
 - [Got�culas formam processador l�quido para computa��o inspirada no c�rebro](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=goticulas-processador-liquido&id=010150261127)
-- [Sat�lites come�am a enxergar abaixo da superf�cie dos oceanos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=satelites-enxergam-abaixo-superficie-oceanos&id=010125261127)
-- [Como testar aplicações com apoio de inteligência artificial sem abrir mão de qualidade](https://www.alura.com.br/artigos/como-testar-aplicacoes-com-apoio-de-inteligencia-artificial)
-- [Pasteuriza��o el�trica: Leite em p� � produzido sem calor](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pasteurizacao-eletrica&id=010170261126)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
