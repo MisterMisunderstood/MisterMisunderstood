@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Como usar inteligência artificial para sugerir código, revisar mudanças e editar arquivos com mais critério](https://www.alura.com.br/artigos/como-usar-ia-para-sugerir-codigo-e-revisar-arquivos)
+- [Antigravidade? For�a da gravidade pode ser invertida no reino qu�ntico](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=forca-gravidade-invertida&id=010130261203)
+- [Mudan�as clim�ticas brecaram uma nova Era do Gelo](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=mudancas-climaticas-brecaram-era-do-gelo&id=010125261203)
 - [Como executar comandos com segurança no ambiente de desenvolvimento](https://www.alura.com.br/artigos/como-executar-comandos-com-seguranca-no-ambiente-de-desenvolvimento)
-- [Como testar aplicações com apoio de inteligência artificial sem abrir mão de qualidade](https://www.alura.com.br/artigos/como-testar-aplicacoes-com-apoio-de-inteligencia-artificial)
-- [Como funciona a sincronização em tempo real no modelo cliente-servidor](https://www.alura.com.br/artigos/sincronizacao-em-tempo-real-no-modelo-cliente-servidor)
-- [O que é Forward Deployed Engineer (FDE) e como se tornar um](https://www.alura.com.br/artigos/forward-deployed-engineer-fde)
-- [Como usar Claude Code com Node para executar comandos e automatizar tarefas](https://www.alura.com.br/artigos/como-usar-claude-code-com-node-para-executar-comandos-e-automatizar-tarefas)
-- [Como planejar tarefas e organizar workflows de desenvolvimento com agentes de IA](https://www.alura.com.br/artigos/como-planejar-tarefas-e-workflows-com-agentes-de-ia)
-- [Otimização de processos: guia completo para eficiência](https://www.alura.com.br/artigos/otimizacao-de-processos)
+- [Mat�ria ativa rasteja, anda e cava como criaturas vivas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=materia-ativa&id=010180261202)
+- [Tela reflexiva apresenta imagens por meses sem gastar energia](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tela-reflexiva-sem-gastar-energia&id=010150261202)
+- [Girosc�pio a laser mede rota��o com sensibilidade sem precedentes](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=giroscopio-laser&id=010165261201)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
