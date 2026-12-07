@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Material inovador fica mais resistente quanto mais � flexionado](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-mais-resistente-quando-flexionado&id=010160261207)
+- [Pregos de madeira substituem equivalentes de a�o na constru��o e marcenaria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pregos-de-madeira&id=010170261207)
+- [Minecraft de DNA constr�i objetos e rob�s no mundo real](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=minecraft-dna&id=010165261207)
 - [Engenharia reversa na era da IA: como programas e jogos são reconstruídos](https://www.alura.com.br/artigos/engenharia-reversa-era-ia-programas-jogos-reconstruidos)
 - [Chips do futuro ter�o fios de ni�bio](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=chips-fios-niobio&id=010110261204)
 - [Por que o hidrog�nio queima de um jeito num dia e de outro no outro?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cor-chama-hidrogenio&id=010115261204)
 - [Como usar inteligência artificial para sugerir código, revisar mudanças e editar arquivos com mais critério](https://www.alura.com.br/artigos/como-usar-ia-para-sugerir-codigo-e-revisar-arquivos)
-- [Antigravidade? For�a da gravidade pode ser invertida no reino qu�ntico](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=forca-gravidade-invertida&id=010130261203)
-- [Mudan�as clim�ticas brecaram uma nova Era do Gelo](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=mudancas-climaticas-brecaram-era-do-gelo&id=010125261203)
-- [Como executar comandos com segurança no ambiente de desenvolvimento](https://www.alura.com.br/artigos/como-executar-comandos-com-seguranca-no-ambiente-de-desenvolvimento)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
