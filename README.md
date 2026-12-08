@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Tempo intr�nseco: F�sica qu�ntica depende de um tempo sem rel�gio](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tempo-intrinseco-sem-relogio&id=010130261208)
+- [Dados s�o transmitidos por gravidade pela primeira vez](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=transmissao-dados-por-gravidade&id=010150261208)
+- [Geometria das teias de aranha inspira sensores mais inteligentes](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=geometria-teias-aranha-sensores&id=010180261208)
 - [Material inovador fica mais resistente quanto mais � flexionado](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-mais-resistente-quando-flexionado&id=010160261207)
 - [Pregos de madeira substituem equivalentes de a�o na constru��o e marcenaria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pregos-de-madeira&id=010170261207)
 - [Minecraft de DNA constr�i objetos e rob�s no mundo real](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=minecraft-dna&id=010165261207)
 - [Engenharia reversa na era da IA: como programas e jogos são reconstruídos](https://www.alura.com.br/artigos/engenharia-reversa-era-ia-programas-jogos-reconstruidos)
-- [Chips do futuro ter�o fios de ni�bio](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=chips-fios-niobio&id=010110261204)
-- [Por que o hidrog�nio queima de um jeito num dia e de outro no outro?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cor-chama-hidrogenio&id=010115261204)
-- [Como usar inteligência artificial para sugerir código, revisar mudanças e editar arquivos com mais critério](https://www.alura.com.br/artigos/como-usar-ia-para-sugerir-codigo-e-revisar-arquivos)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
