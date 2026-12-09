@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Mem�rias FeRAM comerciais dispensam processador e fazem computa��o na mem�ria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=feram-computacao-memoria&id=010110261209)
+- [Qual cor de luz artificial mais perturba a natureza?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cor-luz-artificial-perturba-natureza&id=010125261209)
 - [Tempo intr�nseco: F�sica qu�ntica depende de um tempo sem rel�gio](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tempo-intrinseco-sem-relogio&id=010130261208)
 - [Dados s�o transmitidos por gravidade pela primeira vez](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=transmissao-dados-por-gravidade&id=010150261208)
 - [Geometria das teias de aranha inspira sensores mais inteligentes](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=geometria-teias-aranha-sensores&id=010180261208)
 - [Material inovador fica mais resistente quanto mais � flexionado](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-mais-resistente-quando-flexionado&id=010160261207)
 - [Pregos de madeira substituem equivalentes de a�o na constru��o e marcenaria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pregos-de-madeira&id=010170261207)
-- [Minecraft de DNA constr�i objetos e rob�s no mundo real](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=minecraft-dna&id=010165261207)
-- [Engenharia reversa na era da IA: como programas e jogos são reconstruídos](https://www.alura.com.br/artigos/engenharia-reversa-era-ia-programas-jogos-reconstruidos)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
