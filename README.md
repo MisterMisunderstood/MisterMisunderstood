@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Melhores cursos de IA para aprender fundamentos, machine learning, deep learning e transformers](https://www.alura.com.br/artigos/melhores-cursos-de-ia-fundamentos-machine-learning-deep-learning)
+- [Criado um material que armazena luz por seis meses](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-armazena-luz&id=010115261210)
+- [Garrafa de papel sem pl�stico pode transformar mundo das embalagens](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=garrafa-papel-sem-plastico&id=010125261210)
 - [Como IA e papel ajudaram a testar uma experiência em sala de aula](https://www.alura.com.br/artigos/ia-papel-testes-experiencia-sala-de-aula)
 - [Mem�rias FeRAM comerciais dispensam processador e fazem computa��o na mem�ria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=feram-computacao-memoria&id=010110261209)
 - [Qual cor de luz artificial mais perturba a natureza?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cor-luz-artificial-perturba-natureza&id=010125261209)
 - [Claude Code vs Cursor AI: qual faz mais sentido para programação e automação em 2026](https://www.alura.com.br/artigos/claude-code-vs-cursor-ai-para-programacao)
-- [Tempo intr�nseco: F�sica qu�ntica depende de um tempo sem rel�gio](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tempo-intrinseco-sem-relogio&id=010130261208)
-- [Dados s�o transmitidos por gravidade pela primeira vez](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=transmissao-dados-por-gravidade&id=010150261208)
-- [Geometria das teias de aranha inspira sensores mais inteligentes](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=geometria-teias-aranha-sensores&id=010180261208)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
