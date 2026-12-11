@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Cientistas derretem diamante para estudar exoplanetas e fus�o nuclear](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=diamante-derretido&id=010160261211)
+- [Lente de foco vari�vel sem pe�as m�veis reduzir� espessura das c�meras](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=lente-foco-variavel&id=010170261211)
 - [Melhores cursos de IA para aprender fundamentos, machine learning, deep learning e transformers](https://www.alura.com.br/artigos/melhores-cursos-de-ia-fundamentos-machine-learning-deep-learning)
 - [Criado um material que armazena luz por seis meses](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-armazena-luz&id=010115261210)
 - [Garrafa de papel sem pl�stico pode transformar mundo das embalagens](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=garrafa-papel-sem-plastico&id=010125261210)
 - [Como IA e papel ajudaram a testar uma experiência em sala de aula](https://www.alura.com.br/artigos/ia-papel-testes-experiencia-sala-de-aula)
 - [Mem�rias FeRAM comerciais dispensam processador e fazem computa��o na mem�ria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=feram-computacao-memoria&id=010110261209)
-- [Qual cor de luz artificial mais perturba a natureza?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cor-luz-artificial-perturba-natureza&id=010125261209)
-- [Claude Code vs Cursor AI: qual faz mais sentido para programação e automação em 2026](https://www.alura.com.br/artigos/claude-code-vs-cursor-ai-para-programacao)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
