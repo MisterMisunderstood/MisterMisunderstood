@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Computa��o infinitesimal: Rumo ao controle de m�quinas microsc�picas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=computacao-infinitesimal&id=010150261214)
+- [Tinta sem pigmentos colore objetos com cores f�sicas v�vidas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tinta-sem-pigmentos-cores-fisicas&id=010165261214)
+- [Energia escura pode ser apenas a energia do v�cuo, prop�em astrof�sicos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=energia-escura-vacuo&id=010130261214)
 - [Cientistas derretem diamante para estudar exoplanetas e fus�o nuclear](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=diamante-derretido&id=010160261211)
 - [Lente de foco vari�vel sem pe�as m�veis reduzir� espessura das c�meras](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=lente-foco-variavel&id=010170261211)
 - [Melhores cursos de IA para aprender fundamentos, machine learning, deep learning e transformers](https://www.alura.com.br/artigos/melhores-cursos-de-ia-fundamentos-machine-learning-deep-learning)
 - [Criado um material que armazena luz por seis meses](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=material-armazena-luz&id=010115261210)
-- [Garrafa de papel sem pl�stico pode transformar mundo das embalagens](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=garrafa-papel-sem-plastico&id=010125261210)
-- [Como IA e papel ajudaram a testar uma experiência em sala de aula](https://www.alura.com.br/artigos/ia-papel-testes-experiencia-sala-de-aula)
-- [Mem�rias FeRAM comerciais dispensam processador e fazem computa��o na mem�ria](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=feram-computacao-memoria&id=010110261209)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
