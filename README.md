@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Cactos viram pain�is solares vivos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cactos-paineis-solares-vivos&id=010125261216)
+- [Microsc�pio eletr�nico-�ptico combina o melhor da luz e dos el�trons](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=microscopio-optico-eletronico&id=010165261216)
 - [Retrospectiva 2026: o que marcou o ano da IA e as 10 carreiras mais iniciadas na Alura](https://www.alura.com.br/artigos/retrospectiva-alura-2026)
 - [Mem�ria com esquecimento programado tornar� IA mais eficiente](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=memoria-esquecimento-programado&id=010110261215)
 - [Ondas s�o aprisionadas dentro um material s�lido](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=ondas-eletrons-aprisionadas&id=010115261215)
 - [M�sculos artificiais aprimorados d�o controle preciso aos rob�s](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=musculos-artificiais-aprimorados&id=010180261215)
 - [Computa��o infinitesimal: Rumo ao controle de m�quinas microsc�picas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=computacao-infinitesimal&id=010150261214)
-- [Tinta sem pigmentos colore objetos com cores f�sicas v�vidas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=tinta-sem-pigmentos-cores-fisicas&id=010165261214)
-- [Energia escura pode ser apenas a energia do v�cuo, prop�em astrof�sicos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=energia-escura-vacuo&id=010130261214)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
