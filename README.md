@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Processador fot�nico com uma �nica camada faz IA na velocidade da luz](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=processador-fotonico-ia-velocidade-luz&id=010150261221)
+- [Papel de parede gera eletricidade usando umidade de interiores](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=papel-parede-gera-eletricidade&id=010115261221)
 - [F�sica qu�ntica permite comprovar localiza��o f�sica de uma pessoa](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=gps-quantico&id=010110261218)
 - ["Vida em Marte, diz a Viking." O que a ci�ncia diz hoje?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=vida-marte-ciencia&id=010130261218)
 - [JEV AI: o que é o modelo de decisões rápidas da TypeSafe](https://www.alura.com.br/artigos/jev-ai-typesafe)
 - [Nadadeiras flex�veis ampliam alcance dos drones mar�timos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=nadadeiras-flexiveis-drones-maritimos&id=010170261217)
 - [Pl�stico de celulose � extra�do diretamente das plantas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=plastico-celulose&id=010160261217)
-- [Tendências de tecnologia para 2027: as 4 apostas de IA para acompanhar no próximo ano](https://www.alura.com.br/artigos/tendencias-de-tecnologia-2027)
-- [Cactos viram pain�is solares vivos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=cactos-paineis-solares-vivos&id=010125261216)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
