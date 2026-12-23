@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [O que são embeddings e como eles funcionam em aplicações de IA](https://www.alura.com.br/artigos/o-que-e-embeddings-e-como-funcionam)
 - [Pesquisa salarial dev 2026: os 10 achados do Raio-X da Alura sobre salário em tecnologia](https://www.alura.com.br/artigos/pesquisa-salarial-dev-2026)
 - [Pela primeira vez, efeito qu�ntico move objeto vis�vel](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=efeito-quantico-desloca-objeto-visivel&id=010165261222)
 - [Pele de silicone gera energia para proteger rob�s e edif�cios](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pele-silicone&id=010180261222)
 - [Codex OpenAI: o futuro da programação com IA para devs](https://www.alura.com.br/artigos/codex-openai)
 - [Processador fot�nico com uma �nica camada faz IA na velocidade da luz](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=processador-fotonico-ia-velocidade-luz&id=010150261221)
 - [Papel de parede gera eletricidade usando umidade de interiores](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=papel-parede-gera-eletricidade&id=010115261221)
-- [F�sica qu�ntica permite comprovar localiza��o f�sica de uma pessoa](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=gps-quantico&id=010110261218)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
