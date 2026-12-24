@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Sinapse artificial flex�vel memoriza sinais qu�micos, como o c�rebro](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=sinapse-artificial-flexivel&id=010110261224)
+- [Man�pulo inercial viabiliza treinamento virtual para uso de ferramentas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=manipulo-inercial-treinamento-virtual-ferramentas&id=010170261224)
 - [O que são embeddings e como eles funcionam em aplicações de IA](https://www.alura.com.br/artigos/o-que-e-embeddings-e-como-funcionam)
+- [Laborat�rios aut�nomos: Estamos prontos para a ci�ncia feita por m�quinas?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=laboratorios-autonomos&id=010160261223)
+- [Como produzir toda a carne que o mundo demanda sem danificar o planeta?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=produzir-carne-sem-danificar-planeta&id=010125261223)
 - [Pesquisa salarial dev 2026: os 10 achados do Raio-X da Alura sobre salário em tecnologia](https://www.alura.com.br/artigos/pesquisa-salarial-dev-2026)
 - [Pela primeira vez, efeito qu�ntico move objeto vis�vel](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=efeito-quantico-desloca-objeto-visivel&id=010165261222)
-- [Pele de silicone gera energia para proteger rob�s e edif�cios](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=pele-silicone&id=010180261222)
-- [Codex OpenAI: o futuro da programação com IA para devs](https://www.alura.com.br/artigos/codex-openai)
-- [Processador fot�nico com uma �nica camada faz IA na velocidade da luz](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=processador-fotonico-ia-velocidade-luz&id=010150261221)
-- [Papel de parede gera eletricidade usando umidade de interiores](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=papel-parede-gera-eletricidade&id=010115261221)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
