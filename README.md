@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Ferramentas de BI: guia prático para escolher, usar e comparar](https://www.alura.com.br/artigos/ferramentas-de-bi)
 - [Lasers chegam � escala at�mica](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=lasers-escala-atomica&id=010115261228)
 - [Exoluas com atmosferas e planetas que piscam impressionam astr�nomos](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=exoluas-atmosferas-planetas-piscam&id=010130261228)
 - [Sinapse artificial flex�vel memoriza sinais qu�micos, como o c�rebro](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=sinapse-artificial-flexivel&id=010110261224)
 - [Man�pulo inercial viabiliza treinamento virtual para uso de ferramentas](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=manipulo-inercial-treinamento-virtual-ferramentas&id=010170261224)
 - [O que são embeddings e como eles funcionam em aplicações de IA](https://www.alura.com.br/artigos/o-que-e-embeddings-e-como-funcionam)
 - [Laborat�rios aut�nomos: Estamos prontos para a ci�ncia feita por m�quinas?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=laboratorios-autonomos&id=010160261223)
-- [Como produzir toda a carne que o mundo demanda sem danificar o planeta?](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=produzir-carne-sem-danificar-planeta&id=010125261223)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
