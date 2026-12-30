@@ -124,13 +124,13 @@ Estou iniciando nessa jornada e feliz por fazer parte da <i>guilda</i> de progra
 &nbsp; <br> 
 
 <!-- BLOG-POST-LIST:START -->
+- [Hermes Agent: o que é, como funciona e como automatizar tarefas com um agente de IA](https://www.alura.com.br/artigos/hermes-agent)
 - [Processador de luz finalmente pode ser programado s� com luz](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=chip-fotonico-programado-luz&id=010110261230)
 - [Como extrair ouro de computadores velhos usando luz solar e �gua](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=extrair-ouro-computadores-velhos&id=010125261230)
 - [Dev e negócios: como a IA colocou a construção de soluções ao alcance de todas as áreas](https://www.alura.com.br/artigos/dev-e-negocios-ia-no-code-low-code)
 - [Fitas de Mobius viram bits magn�ticos para armazenamento de dados em 3D](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=fitas-mobius-bits-magneticos&id=010150261229)
 - [Moeda-c�ptero levanta quatro vezes seu pr�prio peso](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=moeda-coptero&id=010180261229)
 - [Ferramentas de BI: guia prático para escolher, usar e comparar](https://www.alura.com.br/artigos/ferramentas-de-bi)
-- [Lasers chegam � escala at�mica](https://www.inovacaotecnologica.com.br/noticias/noticia.php?artigo=lasers-escala-atomica&id=010115261228)
 <!-- BLOG-POST-LIST:END -->
 
   </td>
